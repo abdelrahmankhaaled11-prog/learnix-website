@@ -1,0 +1,119 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --background: #050816;
+  --foreground: #ffffff;
+
+  --navy: #050816;
+  --navy-light: #0b1024;
+
+  --purple: #7c3aed;
+  --purple-light: #8b5cf6;
+
+  --blue: #2563eb;
+  --blue-light: #3b82f6;
+
+  --cyan: #06b6d4;
+  --cyan-light: #22d3ee;
+
+  --text: #ffffff;
+  --text-muted: #9da9c1;
+  --text-soft: #68748c;
+
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050816;
+  color: #ffffff;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #7c3aed;
+  color: #ffffff;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    #7c3aed,
+    #2563eb
+  );
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5cf6;
+}
+
+/* Smooth page */
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Focus */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #8b5cf6;
+  outline-offset: 3px;
+}
+
+/* Remove default button styles */
+
+button {
+  font-family: inherit;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  html {
+    font-size: 15px;
+  }
+}
